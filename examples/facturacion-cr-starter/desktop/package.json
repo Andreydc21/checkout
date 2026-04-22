@@ -1,0 +1,12 @@
+{
+  "name": "facturacion-cr-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "main": "electron-main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^36.2.1"
+  }
+}
