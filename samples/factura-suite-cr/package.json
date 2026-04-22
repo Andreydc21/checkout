@@ -1,0 +1,18 @@
+{
+  "name": "factura-suite-cr-starter",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm-run-all --parallel dev:api dev:web",
+    "dev:api": "npm --workspace @starter/api run dev",
+    "dev:web": "npm --workspace @starter/web run dev",
+    "dev:desktop": "npm --workspace @starter/desktop run dev"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
+  }
+}
