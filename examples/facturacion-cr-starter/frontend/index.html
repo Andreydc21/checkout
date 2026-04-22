@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suite Facturación CR - Starter</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Suite Facturación CR (Starter)</h1>
+      <p>Demo mínima web para autenticación y gestión base.</p>
+
+      <section>
+        <h2>Login</h2>
+        <form id="loginForm">
+          <input id="email" value="admin@empresa.cr" />
+          <input id="password" type="password" value="Admin123*" />
+          <button type="submit">Entrar</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Cliente rápido</h2>
+        <form id="clientForm">
+          <input id="clientName" placeholder="Nombre" required />
+          <input id="clientId" placeholder="Identificación" required />
+          <button type="submit">Guardar cliente</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Facturas</h2>
+        <button id="loadInvoices">Recargar facturas</button>
+        <pre id="output"></pre>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
