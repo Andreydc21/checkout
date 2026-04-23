@@ -46,5 +46,21 @@ Get-ChildItem -Recurse | Select-Object FullName
 
 Revisa que los nombres terminen en `.js`, `.jsx`, `.json`, `.md`, `.html` (no `.txt`).
 
-## 6) Confirmación final
+## 6) Error de ruta (como el que reportaste)
+
+Si PowerShell muestra un error con `...\samples\samples\factura-suite-cr...`, significa que repetiste `samples/` en la ruta.
+
+Ejemplo correcto si estás en:
+
+```
+C:\Users\adelc\Desktop\factura-suite-cr\samples>
+```
+
+Comando correcto:
+
+```powershell
+node --check factura-suite-cr/apps/api/src/server.js
+```
+
+## 7) Confirmación final
 ✅ **Sí, te confirmo que estos archivos se pueden montar en Bloc de notas** con sus extensiones correspondientes.

@@ -29,6 +29,30 @@ Comandos:
 - `npm run dev:web` → Web en `http://localhost:5173`
 - `npm run dev:desktop` → Desktop apuntando a `http://localhost:5173`
 
+
+## Error común en Windows (ruta duplicada)
+
+Si estás en PowerShell dentro de:
+
+```
+C:\Users\...\factura-suite-cr\samples>
+```
+
+**No uses** `samples/factura-suite-cr/...` porque se duplica (`...\samples\samples\...`).
+
+Usa uno de estos comandos correctos según tu carpeta actual:
+
+```powershell
+# Opción A: estás en la raíz del repo
+node --check samples/factura-suite-cr/apps/api/src/server.js
+
+# Opción B: estás dentro de la carpeta samples
+node --check factura-suite-cr/apps/api/src/server.js
+
+# Opción C: estás dentro de samples/factura-suite-cr
+node --check apps/api/src/server.js
+```
+
 ## Nota fiscal
 
 `POST /api/fiscal/hacienda/submit` está en modo **mock** para facilitar pruebas iniciales.
