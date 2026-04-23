@@ -1,0 +1,12 @@
+{
+  "name": "@starter/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "dev": "electron ."
+  },
+  "dependencies": {
+    "electron": "^31.7.7"
+  }
+}
